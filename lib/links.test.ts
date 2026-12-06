@@ -6,7 +6,8 @@ const text = (href: string) => new URL(href).searchParams.get('text');
 
 test('en without clinic', () => {
   const href = bookingHref('en');
-  assert.ok(href.startsWith('https://wa.me/923336489392?text='));
+  // Booking WhatsApp: 0314-7122944 (changed 6 Dec 2026 from 0333-6489392).
+  assert.ok(href.startsWith('https://wa.me/923147122944?text='));
   assert.equal(
     text(href),
     'Assalam o Alaikum. I would like to book an appointment with Dr. Hasan Aziz.\nName:\nProblem:',
@@ -52,4 +53,11 @@ test('directions', () => {
 test('siteHost shows the bare domain', () => {
   assert.equal(siteHost('https://duahospital.pk'), 'duahospital.pk');
   assert.equal(siteHost('https://www.duahospital.pk/about/'), 'duahospital.pk');
+});
+
+test('every booking link uses the current WhatsApp number', () => {
+  for (const href of [bookingHref('en'), bookingHref('ur'), bookingHref('en', 'Dua Hospital'), bookingHref('ur', 'دعا ہسپتال')]) {
+    assert.ok(href.startsWith('https://wa.me/923147122944?'), href);
+    assert.ok(!href.includes('3336489392'), 'old number');
+  }
 });

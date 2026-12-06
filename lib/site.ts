@@ -2,6 +2,7 @@
 export const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL ?? 'https://drhasanaziz.com';
 
-export const WHATSAPP_NUMBER = '923336489392';
+// Booking is WhatsApp only. 0314-7122944 in international format, no + or spaces (wa.me needs it this way).
+export const WHATSAPP_NUMBER = '923147122944';
 
 export type Locale = 'en' | 'ur';

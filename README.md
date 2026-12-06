@@ -70,7 +70,7 @@ Consequence, and it is deliberate: **the exported HTML must never contain a live
 ## Configuration
 
 - **Domain:** `https://drhasanaziz.com`, from `SITE_URL` in `lib/site.ts`. Canonical URLs, `hreflang`, JSON-LD ids, the sitemap and robots all derive from it. Vercel sets the same value as `NEXT_PUBLIC_SITE_URL` (production and preview); keep the two in step.
-- **WhatsApp number:** `WHATSAPP_NUMBER` in `lib/site.ts` (`923336489392`).
+- **WhatsApp number:** `WHATSAPP_NUMBER` in `lib/site.ts` (`923147122944`, i.e. 0314-7122944). Booking is WhatsApp only; every button and the booking message use it through `bookingHref()`.
 
 ## Images
 
