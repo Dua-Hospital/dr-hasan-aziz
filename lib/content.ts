@@ -78,11 +78,11 @@ export const CLINICS: readonly Clinic[] = [
     closeMin: 1290, // 9:30 PM
     days: MON_SAT,
     address: {
-      en: 'First Floor, Bank Plaza, Sher Shah Road, Garden Town, Multan',
-      ur: 'فرسٹ فلور، بینک پلازہ، شیر شاہ روڈ، گارڈن ٹاؤن، ملتان',
+      en: 'Pearl Plaza, Sher Shah Road, Garden Town, Multan',
+      ur: 'پرل پلازہ، شیر شاہ روڈ، گارڈن ٹاؤن، ملتان',
     },
-    landmark: { en: 'Near Shell Petrol Pump', ur: 'نزد شیل پٹرول پمپ' },
-    mapsQuery: 'Dua Hospital Bank Plaza Sher Shah Road Garden Town Multan',
+    landmark: { en: 'Near Shell Pump, opposite Taunsa Street', ur: 'نزد شیل پمپ، تونسہ سٹریٹ کے سامنے' },
+    mapsQuery: 'Dua Hospital Pearl Plaza Sher Shah Road Garden Town Multan',
     hoursText: '8:00 PM – 9:30 PM',
     daysText: { en: 'Monday to Saturday · Sunday off', ur: 'پیر تا ہفتہ · اتوار کو بند' },
     website: 'https://duahospital.pk',

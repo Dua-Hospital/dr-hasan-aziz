@@ -59,7 +59,9 @@ test('clinics', () => {
   assert.ok(hayat.address?.en.includes('Dost Plaza'));
   assert.ok(dua.address?.en.includes('Sher Shah Road'));
   assert.ok(hayat.mapsQuery.includes('Dost Plaza'));
-  assert.equal(dua.mapsQuery, 'Dua Hospital Bank Plaza Sher Shah Road Garden Town Multan');
+  assert.equal(dua.mapsQuery, 'Dua Hospital Pearl Plaza Sher Shah Road Garden Town Multan');
+  assert.ok(dua.address?.en.startsWith('Pearl Plaza'));
+  assert.ok(dua.landmark?.en.includes('opposite Taunsa Street'));
 });
 
 test('reviews ship empty', () => {
