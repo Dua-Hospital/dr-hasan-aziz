@@ -21,7 +21,10 @@ export function StatusPill({ locale }: { locale: Locale }) {
   let text = c.status.neutral;
   let where: string | null = null;
 
-  if (now) {
+  if (now?.onLeave) {
+    text = c.leave.short;
+    where = c.leave.back;
+  } else if (now) {
     const s = heroStatus(now.day, now.minutes, CLINICS);
     switch (s.kind) {
       case 'none-today':

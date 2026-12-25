@@ -1,17 +1,23 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import { karachiParts } from '@/lib/clinic-status';
+import { isOnLeave, karachiParts } from '@/lib/clinic-status';
+import { LEAVE } from '@/lib/content';
+
+export type KarachiNow = { day: number; minutes: number; onLeave: boolean };
 
 /**
- * Pakistan-time day (0 = Sunday) and minutes since midnight, refreshed every 60s.
+ * Pakistan-time day (0 = Sunday), minutes since midnight and whether the doctor is on leave, refreshed every 60s.
  * `null` during SSR and the first client render, so the static HTML stays neutral
  * and hydration matches.
  */
-export function useKarachiNow(): { day: number; minutes: number } | null {
-  const [now, setNow] = useState<{ day: number; minutes: number } | null>(null);
+export function useKarachiNow(): KarachiNow | null {
+  const [now, setNow] = useState<KarachiNow | null>(null);
   useEffect(() => {
-    const tick = () => setNow(karachiParts(new Date()));
+    const tick = () => {
+      const instant = new Date();
+      setNow({ ...karachiParts(instant), onLeave: isOnLeave(instant, LEAVE) });
+    };
     tick();
     const id = setInterval(tick, 60_000);
     return () => clearInterval(id);

@@ -45,6 +45,8 @@ Node 22.18+ is needed so `node --test` can run the TypeScript files without a bu
 
 Every "open now" label comes from `lib/clinic-status.ts`, which reads the day and minute in **Asia/Karachi** (not the visitor's device clock) and reduces both clinics to `closed-today | later | open | done`. `components/live/useKarachiNow.ts` returns `null` until the client mounts and re-checks every 60 seconds.
 
+**Leave:** between the two dates in `LEAVE` (`lib/content.ts`) the site shows the leave alert, and the pill, today card and clinic badges say the doctor is on leave. It switches itself off afterwards. For the next leave, change those dates and both `leave` texts, then redeploy.
+
 Consequence, and it is deliberate: **the exported HTML must never contain a live status.** Build-time HTML, search engines and no-JS visitors get the neutral "Open 7 days · see timings" text from `lib/content.ts`.
 
 ## Project layout

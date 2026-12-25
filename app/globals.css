@@ -93,6 +93,11 @@ section{padding:120px 0 0;scroll-margin-top:90px}
 
 /* ================= HERO ================= */
 .hero{padding-top:24px}
+.leave{margin-bottom:16px;padding:18px 24px;border-radius:var(--r-md);background:var(--warn-bg);border:1px solid #F3D9A8;color:var(--n700);display:flex;gap:14px;font-size:15.5px;line-height:24px}
+.leave b{display:block;font-size:17px;color:var(--warn)}
+.leave>svg{color:var(--warn);margin-top:2px}
+.leave .btn{--h:48px;margin-inline-start:auto;align-self:center;flex:none}
+@media (max-width:760px){.leave{flex-wrap:wrap;padding:18px 20px}.leave>div{flex:1}.leave .btn{width:100%}}
 .bento{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
 .h-main{grid-column:1/span 7;padding:44px 44px 38px;position:relative;overflow:hidden}
 .h-main::before{content:"";position:absolute;right:-140px;top:-140px;width:380px;height:380px;border-radius:50%;background:radial-gradient(circle,var(--b100),transparent 70%)}
@@ -538,11 +543,11 @@ footer{margin-top:64px;background:var(--b900);color:var(--b200);padding:64px 0 3
 [dir=rtl][lang=ur] :is(div.plate > div > div.nm,div.side > b.side-title,div.t-head > h3,ul.tl > li > b,ol.steps > li > div > b,div.ft-brand > div.nm){font-size:18px;font-weight:600;line-height:1.8}
 [dir=rtl][lang=ur] :is(nav.menu > a:not(.btn)){font-size:16px;font-weight:400;line-height:1.8}
 [dir=rtl][lang=ur] :is(div.card.acc > details > p,div.final > div > div > p){font-size:16px;font-weight:400;line-height:2}
-[dir=rtl][lang=ur] :is(a.brand > span,div.cred > div > b,a.card.rb > div > b,a.card.rb.wa-link > div > b,div.fact > b,li.ex > b,div.card.tx > b,div.card.ask > div > b,div.emerg > div > b,div.card.acc > details > summary){font-size:16px;font-weight:600;line-height:1.8}
-[dir=rtl][lang=ur] :is(div.side > span.side-sub,li.ex > span,div.card.ask > div > span,div.cl-time > span,div.cl-addr > div,div.wrap > div.holiday,ol.steps > li > div > span,div.emerg > div,nav.ft-links > a,div.ft-links > a.wa-link,div.ft-links > a){font-size:14px;font-weight:400;line-height:1.8}
+[dir=rtl][lang=ur] :is(a.brand > span,div.cred > div > b,a.card.rb > div > b,a.card.rb.wa-link > div > b,div.fact > b,li.ex > b,div.card.tx > b,div.card.ask > div > b,div.emerg > div > b,div.leave > div > b,div.card.acc > details > summary){font-size:16px;font-weight:600;line-height:1.8}
+[dir=rtl][lang=ur] :is(div.side > span.side-sub,li.ex > span,div.card.ask > div > span,div.cl-time > span,div.cl-addr > div,div.wrap > div.holiday,ol.steps > li > div > span,div.emerg > div,div.leave > div,nav.ft-links > a,div.ft-links > a.wa-link,div.ft-links > a){font-size:14px;font-weight:400;line-height:1.8}
 [dir=rtl][lang=ur] :is(ul.tl > li > span.where,div.card.tx > p,div.ft-brand > p){font-size:14px;font-weight:400;line-height:2}
 [dir=rtl][lang=ur] :is(nav.nav-links > a){font-size:14px;font-weight:500;line-height:1.8}
-[dir=rtl][lang=ur] :is(a.skip-link,div.nav-in > a.btn.btn-pri.wa-link,nav.menu > a.btn.btn-pri.wa-link,div.h-ctas > a.btn.btn-pri.wa-link,div.h-ctas > a.btn.btn-ghost,div.t-row > b.t-name,div.tabs > button,div.card.ask > a.btn.wa-link,div.cl-act > a.btn.btn-ghost,div.cl-act > a.btn.btn-pri.wa-link,div.book > div > a.btn.btn-pri.wa-link,div.final > a.btn.btn-pri.wa-link,div.ft-brand > a.btn.wa-link,div.ft-clinic > b,div.dock > a.btn.btn-ghost,div.dock > a.btn.btn-pri.wa-link){font-size:14px;font-weight:600;line-height:1.8}
+[dir=rtl][lang=ur] :is(a.skip-link,div.nav-in > a.btn.btn-pri.wa-link,nav.menu > a.btn.btn-pri.wa-link,div.h-ctas > a.btn.btn-pri.wa-link,div.h-ctas > a.btn.btn-ghost,div.t-row > b.t-name,div.tabs > button,div.card.ask > a.btn.wa-link,div.cl-act > a.btn.btn-ghost,div.cl-act > a.btn.btn-pri.wa-link,div.book > div > a.btn.btn-pri.wa-link,div.leave > a.btn.btn-pri.wa-link,div.final > a.btn.btn-pri.wa-link,div.ft-brand > a.btn.wa-link,div.ft-clinic > b,div.dock > a.btn.btn-ghost,div.dock > a.btn.btn-pri.wa-link){font-size:14px;font-weight:600;line-height:1.8}
 [dir=rtl][lang=ur] :is(div.cred > div > span,a.card.rb > div > span,a.card.rb.wa-link > div > span,div.fact > span,div.cl-addr > div > small,div.wa-top > div > small,div.chat > div.msg.me,div.chat > div.msg.them,div.ft > div > div.ft-note,div.ft-links > div.ft-emerg,div.ft-bottom > span.ft-copy){font-size:14px;font-weight:400;line-height:1.8}
 [dir=rtl][lang=ur] :is(div.card.h-main > p.h-note,div.plate > div > div.q){font-size:14px;font-weight:400;line-height:2}
 [dir=rtl][lang=ur] :is(a.brand > span > small,span.pill-status > b,div.t-head > span.d){font-size:14px;font-weight:500;line-height:1.8}
@@ -550,8 +555,8 @@ footer{margin-top:64px;background:var(--b900);color:var(--b200);padding:64px 0 3
 @media (max-width:760px){
   [dir=rtl][lang=ur] :is(div.about-l > h2,div.sec-head > div > h2,div.book > div > h2,div.wrap.faq > div > h2){font-size:24px}
   [dir=rtl][lang=ur] :is(p.h-statement > strong,div.card.h-main > p.h-statement,div.plate > div > div.nm,div.side > b.side-title,div.t-head > h3,div.about-l > p.lead,ul.tl > li > b,div.sec-head > div > p.lead,div.book > div > p.lead,ol.steps > li > div > b,div.wrap.faq > div > p.lead,div.ft-brand > div.nm){font-size:16px}
-  [dir=rtl][lang=ur] :is(a.brand > span,nav.menu > a:not(.btn),div.cred > div > b,a.card.rb > div > b,a.card.rb.wa-link > div > b,div.fact > b,li.ex > b,div.card.tx > b,div.emerg > div > b,div.card.acc > details > p,div.final > div > div > p){font-size:15px}
-  [dir=rtl][lang=ur] :is(a.skip-link,nav.nav-links > a,nav.menu > a.btn.btn-pri.wa-link,div.side > span.side-sub,div.t-row > b.t-name,li.ex > span,div.tabs > button,div.card.ask > div > span,div.cl-time > span,div.cl-act > a.btn.btn-ghost,div.cl-act > a.btn.btn-pri.wa-link,div.wrap > div.holiday,ol.steps > li > div > span,div.emerg > div,div.ft-brand > p,div.ft-brand > a.btn.wa-link,nav.ft-links > a,div.ft-links > a.wa-link,div.ft-links > a,div.dock > a.btn.btn-ghost,div.dock > a.btn.btn-pri.wa-link){font-size:14px}
+  [dir=rtl][lang=ur] :is(a.brand > span,nav.menu > a:not(.btn),div.cred > div > b,a.card.rb > div > b,a.card.rb.wa-link > div > b,div.fact > b,li.ex > b,div.card.tx > b,div.emerg > div > b,div.leave > div > b,div.card.acc > details > p,div.final > div > div > p){font-size:15px}
+  [dir=rtl][lang=ur] :is(a.skip-link,nav.nav-links > a,nav.menu > a.btn.btn-pri.wa-link,div.side > span.side-sub,div.t-row > b.t-name,li.ex > span,div.tabs > button,div.card.ask > div > span,div.cl-time > span,div.cl-act > a.btn.btn-ghost,div.cl-act > a.btn.btn-pri.wa-link,div.wrap > div.holiday,ol.steps > li > div > span,div.emerg > div,div.leave > div,div.ft-brand > p,div.ft-brand > a.btn.wa-link,nav.ft-links > a,div.ft-links > a.wa-link,div.ft-links > a,div.dock > a.btn.btn-ghost,div.dock > a.btn.btn-pri.wa-link){font-size:14px}
 }
 /* Display: the hero name, the brand's Urdu Display (40 on phones to 56), growing over the same widths as the English one. */
 [dir=rtl][lang=ur] .h-name{font-size:clamp(40px,2.241vw + 22.92px,56px);font-weight:700;line-height:1.8;word-spacing:0.15em}

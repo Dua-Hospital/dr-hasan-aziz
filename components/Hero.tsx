@@ -4,6 +4,7 @@ import type { Locale } from '@/lib/site';
 import { Icon } from './icons';
 import { InfoStrip } from './InfoStrip';
 import { PortraitCard } from './PortraitCard';
+import { LeaveNotice } from './live/LeaveNotice';
 import { StatusPill } from './live/StatusPill';
 import { TodayCard } from './live/TodayCard';
 
@@ -17,6 +18,7 @@ export function Hero({ c, locale }: { c: SiteContent; locale: Locale }) {
   return (
     <div className="hero">
       <div className="wrap">
+        <LeaveNotice locale={locale} />
         <div className="bento">
           <div className="card h-main rv">
             <StatusPill locale={locale} />

@@ -40,6 +40,13 @@ export function karachiParts(instant: Date): { day: number; minutes: number } {
   };
 }
 
+/** Whether `instant` falls in the leave: both dates are inclusive, in Pakistan time (UTC+5 all year). */
+export function isOnLeave(instant: Date, leave: { from: string; to: string }): boolean {
+  const start = Date.parse(`${leave.from}T00:00:00+05:00`);
+  const end = Date.parse(`${leave.to}T00:00:00+05:00`) + 86_400_000;
+  return instant.getTime() >= start && instant.getTime() < end;
+}
+
 export function clinicState(day: number, minutes: number, clinic: ClinicHours): ClinicState {
   if (!clinic.days[day]) return { kind: 'closed-today' };
   if (minutes < clinic.openMin) return { kind: 'later', minsUntilOpen: clinic.openMin - minutes };

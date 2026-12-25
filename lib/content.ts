@@ -97,6 +97,12 @@ export const CLINICS: readonly Clinic[] = [
   },
 ];
 
+/**
+ * The doctor's leave, both dates inclusive (Pakistan time). The site shows the notice only between them.
+ * For the next leave, change these and the dates in both `leave` texts below.
+ */
+export const LEAVE = { from: '2026-12-24', to: '2027-01-10' } as const;
+
 /* ------------------------------------------------------------------ */
 /*  Treatments (21, in the mockup's order)                             */
 /* ------------------------------------------------------------------ */
@@ -180,6 +186,12 @@ export interface SiteContent {
     done: string;
     closedToday: string;
     noClinicNote: Text; // (day name)
+  };
+  /** Shown only during LEAVE. */
+  leave: Titled & {
+    short: string; // status pill, clinic badges and today rows
+    back: string; // the pill's detail and the today card
+    cta: string; // before the WhatsApp number on the alert's button
   };
   hero: {
     overline: string;
@@ -308,6 +320,13 @@ const en: SiteContent = {
     done: 'Closed for today',
     closedToday: 'Closed today',
     noClinicNote: (day) => `Both clinics are closed today. Send a WhatsApp message to book for ${day}.`,
+  },
+  leave: {
+    title: 'Dr. Hasan Aziz is on leave from 24 December 2026 to 10 January 2027',
+    body: 'He is not at either clinic on these dates, but he is available for online consultations. Message on WhatsApp to confirm the timings. He is back at the clinics on Monday, 11 January 2027.',
+    short: 'Doctor on leave',
+    back: 'online consultations available',
+    cta: 'WhatsApp',
   },
   hero: {
     overline: 'Consultant Physician & Medical Specialist · FCPS Medicine',
@@ -496,6 +515,13 @@ const ur: SiteContent = {
     done: 'آج کے لیے بند',
     closedToday: 'آج بند ہے',
     noClinicNote: (day) => `آج دونوں کلینک بند ہیں۔ ${day} کی اپوائنٹمنٹ کے لیے واٹس ایپ پر پیغام بھیجیں۔`,
+  },
+  leave: {
+    title: 'ڈاکٹر حسن عزیز 24 دسمبر 2026 سے 10 جنوری 2027 تک چھٹی پر ہیں',
+    body: 'ان تاریخوں میں وہ کسی کلینک میں نہیں ہوں گے، لیکن آن لائن مشورے کے لیے دستیاب ہیں۔ وقت کی تصدیق کے لیے واٹس ایپ پر پیغام بھیجیں۔ کلینک میں پیر، 11 جنوری 2027 سے دوبارہ مریض دیکھیں گے۔',
+    short: 'ڈاکٹر چھٹی پر ہیں',
+    back: 'آن لائن مشورہ دستیاب ہے',
+    cta: 'واٹس ایپ',
   },
   hero: {
     overline: 'کنسلٹنٹ فزیشن اور میڈیکل سپیشلسٹ · FCPS میڈیسن',

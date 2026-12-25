@@ -61,3 +61,9 @@ test('every booking link uses the current WhatsApp number', () => {
     assert.ok(!href.includes('3336489392'), 'old number');
   }
 });
+
+test('bookingHref can ask for an online appointment', () => {
+  assert.match(decodeURIComponent(bookingHref('en', undefined, true)), /book an online appointment with Dr\. Hasan Aziz\./);
+  assert.match(decodeURIComponent(bookingHref('ur', undefined, true)), /سے آن لائن اپوائنٹمنٹ چاہیے/);
+  assert.doesNotMatch(decodeURIComponent(bookingHref('en')), /online/);
+});

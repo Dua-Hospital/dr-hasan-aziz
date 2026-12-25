@@ -24,6 +24,7 @@ export function TodayCard({ locale }: { locale: Locale }) {
   const c = getContent(locale);
   const now = useKarachiNow();
   const sunday = now !== null && !CLINICS.some((x) => x.days[now.day]); // no clinic works today
+  const onLeave = now !== null && now.onLeave;
   const nextDay = now ? c.days[(nextWorkingDay(now.day, CLINICS) + 6) % 7] : '';
   // Only today's clinics go on the track (Hayat is off on Friday, Dua on Sunday). Before hydration,
   // and on a day with no clinic (that layout hides the track), draw them all.
@@ -47,7 +48,7 @@ export function TodayCard({ locale }: { locale: Locale }) {
         <h3>{c.today.heading}</h3>
         <span className="d">{date}</span>
       </div>
-      <div className={sunday ? 'is-sunday' : undefined}>
+      <div className={sunday || onLeave ? 'is-sunday' : undefined}>
         <div className="track">
           <div className="rail" />
           {onTrack.map((x) => (
@@ -96,7 +97,7 @@ export function TodayCard({ locale }: { locale: Locale }) {
             );
           })}
         </div>
-        <div className="sunday">{c.status.noClinicNote(nextDay)}</div>
+        <div className="sunday">{onLeave ? `${c.leave.short} · ${c.leave.back}` : c.status.noClinicNote(nextDay)}</div>
       </div>
     </div>
   );

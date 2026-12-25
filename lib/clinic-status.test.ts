@@ -4,6 +4,7 @@ import {
   clinicState,
   clinicsOn,
   heroStatus,
+  isOnLeave,
   nextWorkingDay,
   karachiParts,
   formatDuration,
@@ -52,6 +53,14 @@ test('heroStatus page left open across a boundary', () => {
 test('karachiParts from UTC', () => {
   assert.deepEqual(karachiParts(new Date('2026-11-09T06:00:00Z')), { day: 1, minutes: 660 });
   assert.deepEqual(karachiParts(new Date('2026-11-07T20:30:00Z')), { day: 0, minutes: 90 });
+});
+
+test('isOnLeave covers both dates, in Pakistan time', () => {
+  const leave = { from: '2026-12-24', to: '2027-01-10' };
+  assert.equal(isOnLeave(new Date('2026-12-23T18:59:59Z'), leave), false); // 23 Dec, 11:59 PM
+  assert.equal(isOnLeave(new Date('2026-12-23T19:00:00Z'), leave), true); // 24 Dec, midnight
+  assert.equal(isOnLeave(new Date('2027-01-10T18:59:59Z'), leave), true); // 10 Jan, 11:59 PM
+  assert.equal(isOnLeave(new Date('2027-01-10T19:00:00Z'), leave), false); // 11 Jan, midnight
 });
 
 test('formatDuration', () => {
