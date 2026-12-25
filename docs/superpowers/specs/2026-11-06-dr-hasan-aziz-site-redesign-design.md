@@ -228,7 +228,7 @@ The English blurbs and Urdu names are as in the mockup's `TX` array. This list r
 - Remove "چیف فزیشن" from the Urdu keywords.
 
 ### 6.4 SEO
-- **Physician:** update the JSON-LD (`lib/schema.ts`) so the Physician `worksFor` both clinics.
+- **Physician:** update the JSON-LD (`lib/schema.ts`) so the doctor `worksFor` both clinics. Since 2026-12-25 he is a `Person`; one `Physician` entry per clinic holds his address and hours there, because the clinic's own hours can differ.
 - **MedicalClinic:** one entry each for Hayat and Dua, with `openingHoursSpecification` Monday–Saturday at the hours above.
 - **Other metadata:**
   - Remove the "Prime Hospital" data.

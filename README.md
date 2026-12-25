@@ -63,7 +63,7 @@ Consequence, and it is deliberate: **the exported HTML must never contain a live
 | `lib/content.ts` | all copy and data, `en` + `ur` |
 | `lib/clinic-status.ts` | pure Pakistan-time status maths and formatting |
 | `lib/links.ts` | `bookingHref`, `directionsHref` — the single booking seam |
-| `lib/schema.ts` | JSON-LD graph: one `Physician`, one `MedicalClinic` per clinic |
+| `lib/schema.ts` | JSON-LD graph: the doctor (`Person`), each clinic (`MedicalClinic`) and his sessions there (`Physician`, with his hours) |
 | `lib/scroll.ts` | easing, scroll duration and progress-ring maths |
 | `lib/site.ts` | `SITE_URL`, `WHATSAPP_NUMBER`, `Locale` |
 | `lib/*.test.ts` | unit tests for the modules above |
@@ -78,9 +78,10 @@ Consequence, and it is deliberate: **the exported HTML must never contain a live
 
 | File | Used by |
 |---|---|
-| `public/images/dr-hasan-aziz-about.jpg` | hero portrait (`PortraitCard`) and the final CTA avatar |
-| `public/images/dr-hasan-aziz-consultation.jpg` | About section photo and the WhatsApp chat avatar |
+| `public/images/dr-hasan-aziz-about.webp` | hero portrait (`PortraitCard`) and the final CTA avatar |
+| `public/images/dr-hasan-aziz-consultation.webp` | About section photo and the WhatsApp chat avatar |
 | `public/images/dr-hasan-aziz-hero.jpg` | not referenced yet; only the unused `--photo` custom property points at it |
+| `public/images/dr-hasan-aziz-share.jpg` | link preview (`og:image`, Twitter card) and the JSON-LD; cropped from the hero photo |
 
 The header logo and favicon are a "HA" monogram in brand Blue 600 with a Green 500 dot (`public/brand/dr-hasan-aziz-mark.svg`, `app/icon.svg`). Swap both files if an official doctor logo is made.
 

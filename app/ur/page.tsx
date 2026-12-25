@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { getContent } from '@/lib/content';
-import { SITE_URL } from '@/lib/site';
+import { SHARE_IMAGE, SITE_URL } from '@/lib/site';
 import { Page } from '@/components/Page';
 
 const content = getContent('ur');
@@ -25,11 +25,13 @@ export const metadata: Metadata = {
     alternateLocale: 'en_PK',
     title: content.meta.title,
     description: content.meta.description,
+    images: [{ ...SHARE_IMAGE, alt: content.portrait.plateSub }],
   },
   twitter: {
-    card: 'summary',
+    card: 'summary_large_image',
     title: content.meta.title,
     description: content.meta.description,
+    images: [{ ...SHARE_IMAGE, alt: content.portrait.plateSub }],
   },
 };
 

@@ -271,3 +271,7 @@ The role now reads «کنسلٹنٹ فزیشن اور میڈیکل سپیشلس�
 - leave.back — آن لائن مشورہ دستیاب ہے
 - leave.cta — واٹس ایپ (followed by the number)
 - WhatsApp message from the alert — السلام علیکم۔ مجھے ڈاکٹر حسن عزیز سے آن لائن اپوائنٹمنٹ چاہیے۔
+
+## 2026-12-25 — Search description (shorter, so Google does not cut it)
+
+- meta.description — ملتان میں کنسلٹنٹ فزیشن اور میڈیکل سپیشلسٹ۔ شوگر، بلڈ پریشر، بخار، دمہ اور معدے کا علاج۔ FCPS، میڈیکل ڈائریکٹر دعا ہسپتال۔ واٹس ایپ پر اپوائنٹمنٹ لیں۔

@@ -276,7 +276,7 @@ const en: SiteContent = {
   meta: {
     title: 'Dr. Hasan Aziz — Consultant Physician & Medical Specialist in Multan',
     description:
-      'Dr. Hasan Aziz (MBBS, FCPS Medicine), Medical Director of Dua Hospital and consultant physician and medical specialist at Dua Hospital and Hayat Medical Center, Multan. Treatment for diabetes, blood pressure, fever, heart, liver, kidney, allergy and asthma. Open every day. Book on WhatsApp.',
+      'Consultant physician & medical specialist in Multan for diabetes, blood pressure, fever and asthma. FCPS, Medical Director of Dua Hospital. Book on WhatsApp.',
     keywords: [
       'Dr Hasan Aziz',
       'doctor in Multan',
@@ -470,7 +470,7 @@ const ur: SiteContent = {
   meta: {
     title: 'ڈاکٹر حسن عزیز — کنسلٹنٹ فزیشن اور میڈیکل سپیشلسٹ، ملتان',
     description:
-      'ڈاکٹر حسن عزیز (MBBS، FCPS میڈیسن)، میڈیکل ڈائریکٹر دعا ہسپتال، اور کنسلٹنٹ فزیشن اور میڈیکل سپیشلسٹ، دعا ہسپتال اور حیات میڈیکل سنٹر ملتان۔ شوگر، بلڈ پریشر، بخار، دل، جگر، گردے، الرجی اور دمہ کا علاج۔ ہر روز۔ اپوائنٹمنٹ واٹس ایپ پر۔',
+      'ملتان میں کنسلٹنٹ فزیشن اور میڈیکل سپیشلسٹ۔ شوگر، بلڈ پریشر، بخار، دمہ اور معدے کا علاج۔ FCPS، میڈیکل ڈائریکٹر دعا ہسپتال۔ واٹس ایپ پر اپوائنٹمنٹ لیں۔',
     keywords: [
       'ڈاکٹر حسن عزیز',
       'ڈاکٹر ملتان',

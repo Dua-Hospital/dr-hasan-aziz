@@ -1,5 +1,4 @@
 import Image from 'next/image';
-import { DOCTOR } from '@/lib/content';
 import type { CSSProperties } from 'react';
 import type { IconName, SiteContent } from '@/lib/content';
 import { Icon } from './icons';
@@ -24,8 +23,8 @@ export function About({ c }: { c: SiteContent }) {
           </p>
           <div className="about-photo-card rv" style={{ marginTop: 28, marginBottom: 20 }}>
             <Image
-              src="/images/dr-hasan-aziz-consultation.jpg"
-              alt={DOCTOR.name}
+              src="/images/dr-hasan-aziz-consultation.webp"
+              alt={c.portrait.plateTitle}
               width={640}
               height={400}
               style={{ width: '100%', height: '100%', objectFit: 'cover' }}

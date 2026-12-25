@@ -301,7 +301,7 @@ section{padding:120px 0 0;scroll-margin-top:90px}
 .phone{justify-self:center;width:330px;max-width:100%;border-radius:40px;background:#0B1B33;padding:12px;box-shadow:0 40px 80px -30px rgba(0,0,0,.6),inset 0 0 0 1px rgba(255,255,255,.08)}
 .screen{border-radius:30px;overflow:hidden;background:#EFEAE2}
 .wa-top{display:flex;align-items:center;gap:10px;padding:14px 16px;background:#075E54;color:#fff;font-size:14px;line-height:20px}
-.wa-top .av{width:36px;height:36px;border-radius:50%;background:url("/images/dr-hasan-aziz-consultation.jpg") center 15%/cover}
+.wa-top .av{width:36px;height:36px;border-radius:50%;background:url("/images/dr-hasan-aziz-consultation.webp") center 15%/cover}
 .wa-top small{display:block;opacity:.75;font-size:12px}
 .chat{padding:16px 12px;display:flex;flex-direction:column;gap:8px;min-height:340px;color:var(--n900)}
 .msg{max-width:86%;padding:8px 11px 6px;border-radius:12px;font-size:14px;line-height:20px;box-shadow:0 1px 1px rgba(0,0,0,.08)}
@@ -354,7 +354,7 @@ section{padding:120px 0 0;scroll-margin-top:90px}
 .final svg.bg-ecg path{fill:none;stroke:#fff;stroke-width:2;stroke-dasharray:1500;stroke-dashoffset:1500;animation:draw2 7s linear infinite}
 @keyframes draw2{to{stroke-dashoffset:-1500}}
 .final>div{position:relative;display:flex;align-items:center;gap:22px}
-.final .av{width:84px;height:84px;border-radius:50%;background:url("/images/dr-hasan-aziz-about.jpg") center 15%/cover;border:3px solid rgba(255,255,255,.6);flex:none}
+.final .av{width:84px;height:84px;border-radius:50%;background:url("/images/dr-hasan-aziz-about.webp") center 15%/cover;border:3px solid rgba(255,255,255,.6);flex:none}
 .final h2{color:#fff;margin:0 0 4px;font-size:clamp(26px,1.6vw + 16px,36px)}
 .final p{color:var(--b100)}
 .final .btn-pri{background:#fff;color:var(--b700);position:relative}
