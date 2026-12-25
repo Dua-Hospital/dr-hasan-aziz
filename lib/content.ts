@@ -6,7 +6,7 @@ import type { Locale } from './site.ts';
 
 export type IconName = 'fever'|'bug'|'allergy'|'head'|'bone'|'sugar'|'bp'|'blood'|'scale'|'kidney'|'bladder'
   |'heart'|'brain'|'zap'|'acid'|'ulcer'|'liver'|'virus'|'cough'|'asthma'|'lungs'
-  |'wa'|'arrow'|'chev'|'menu'|'close'|'check'|'award'|'cap'|'pin'|'chat'|'nav'|'cal'|'plus'|'alert'|'clock'|'file'|'steth'|'list'|'star'|'globe'
+  |'wa'|'arrow'|'chev'|'menu'|'close'|'award'|'cap'|'pin'|'chat'|'nav'|'cal'|'plus'|'alert'|'clock'|'file'|'steth'|'list'|'star'|'globe'
   |Network;
 
 /** Social networks; each name is also its icon name. */

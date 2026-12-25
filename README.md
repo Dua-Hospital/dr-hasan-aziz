@@ -80,8 +80,7 @@ Consequence, and it is deliberate: **the exported HTML must never contain a live
 |---|---|
 | `public/images/dr-hasan-aziz-about.webp` | hero portrait (`PortraitCard`) and the final CTA avatar |
 | `public/images/dr-hasan-aziz-consultation.webp` | About section photo and the WhatsApp chat avatar |
-| `public/images/dr-hasan-aziz-hero.jpg` | not referenced yet; only the unused `--photo` custom property points at it |
-| `public/images/dr-hasan-aziz-share.jpg` | link preview (`og:image`, Twitter card) and the JSON-LD; cropped from the hero photo |
+| `public/images/dr-hasan-aziz-share.jpg` | link preview (`og:image`, Twitter card) and the JSON-LD; cropped from `dr-hasan-aziz-hero.jpg`, which is in the git history before this file |
 
 The header logo and favicon are a "HA" monogram in brand Blue 600 with a Green 500 dot (`public/brand/dr-hasan-aziz-mark.svg`, `app/icon.svg`). Swap both files if an official doctor logo is made.
 

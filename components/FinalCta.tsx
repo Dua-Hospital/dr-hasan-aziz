@@ -6,7 +6,7 @@ import { Icon } from './icons';
 const ECG =
   'M0 40 H300 l14 -6 l10 6 h20 l12 -32 l16 64 l12 -40 l10 8 h60 l12 -6 l12 6 H760 l14 -6 l10 6 h20 l12 -32 l16 64 l12 -40 l10 8 h60 l12 -6 l12 6 H1200';
 
-/** The closing call to action card. The avatar uses --photo, supplied later by the user. */
+/** The closing call to action card. */
 export function FinalCta({ c, locale }: { c: SiteContent; locale: Locale }) {
   const f = c.final;
   return (
