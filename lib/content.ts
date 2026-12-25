@@ -323,7 +323,7 @@ const en: SiteContent = {
   },
   leave: {
     title: 'Dr. Hasan Aziz is on leave from 24 December 2026 to 10 January 2027',
-    body: 'He is not at either clinic on these dates, but he is available for online consultations. Message on WhatsApp to confirm the timings. He is back at the clinics on Monday, 11 January 2027.',
+    body: 'He is not at either clinic on these dates, but he is available for online consultations. Message on WhatsApp to confirm the timings. He will be back at the clinics on Monday, 11 January 2027.',
     short: 'Doctor on leave',
     back: 'online consultations available',
     cta: 'WhatsApp',
